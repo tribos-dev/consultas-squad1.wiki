@@ -1,11 +1,11 @@
 
 # Group [Nome do Grupo de Rotas]
 
-## [Nome da Rota] [http://localhost:8080/consultas/api]
+## [FIPE] [http://localhost:8080/consultas/api/fipe/marcas]
 
-Breve descrição da requisição.
+Lista as marcas de veículos disponíveis por tipo (carros, motos ou caminhões).
 
-### [Nome da Rota] [MÉTODO HTTP]
+### [/fipe/marcas] [GET]
 
 :::
 
@@ -13,7 +13,9 @@ Breve descrição da requisição.
 
 Nome          | Requisição |   Tipo  |  Tamanho  |  Ocorrência  |  Observação
 
-[nome\_campo] |   [E/S]    |  [Tipo] | [Tamanho] | [Ocorrência] | [Observação]
+[tipoVeiculo] |   [E]    |  [String] | [ - ] | [Obrigatório] | [Valores aceitos: CARROS, MOTOS, CAMINHOES]
+[codigo] |   [S]    |  [String] | [ - ] | [Obrigatório] | [Código identificador da marca]
+[nome] |   [S]    |  [String] | [ - ] | [Obrigatório] | [ Nome da marca]
 ...
 :::
 
