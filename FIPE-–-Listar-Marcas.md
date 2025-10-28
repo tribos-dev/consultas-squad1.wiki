@@ -42,7 +42,9 @@ Descrição dos erros específicos da rota, se houver, e como eles se relacionam
 
   + Request (application/json)
 
-<!-- Response 200 (application/json) -->
+  + Response 200 (application/json)
+
+<!-- end list -->
 
 ```json
   {
@@ -74,7 +76,7 @@ Descrição dos erros específicos da rota, se houver, e como eles se relacionam
 }
 ```
 
-  + Response 400 (application/json)
+  + Response 401 (application/json)
 
 <!-- end list -->
 
@@ -82,8 +84,8 @@ Descrição dos erros específicos da rota, se houver, e como eles se relacionam
 {
   "erros": [
     {
-      "codigo": "[codigo_erro]",
-      "mensagem": "Mensagem de erro detalhada."
+      "codigo": "AUTH_001",
+      "mensagem": "Credenciais de autenticação inválidas ou ausentes"
     }
   ]
 }
@@ -97,7 +99,23 @@ Descrição dos erros específicos da rota, se houver, e como eles se relacionam
 {
   "erros": [
     {
-      "mensagem": "Ocorreu um erro interno no servidor."
+      "codigo": "FIPE_002",
+      "mensagem": "Erro na comunicação com a API FIPE externa"
+    }
+  ]
+}
+```
+
+  + Response 503 (application/json)
+
+<!-- end list -->
+
+```json
+{
+  "erros": [
+    {
+      "codigo": "FIPE_003", 
+      "mensagem": "Serviço FIPE temporariamente indisponível"
     }
   ]
 }
