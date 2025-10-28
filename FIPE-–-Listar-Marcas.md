@@ -31,38 +31,46 @@ Descrição dos erros específicos da rota, se houver, e como eles se relacionam
   + Parameters
 
       + Headers
-        [Nome do Header]: [Valor do Exemplo] (required/optional, [tipo]) - [Descrição do Header]
+        [Authorization]: [Basic YWRtaW46YWRtaW4xMjM=] (required, [string]) - [Autenticação básica com credenciais admin:admin123]
         ...
       + Path
-          + [nome\_parametro\_path]: `[exemplo_valor]` (required/optional, [tipo]) - [Descrição do Parâmetro]
+          + (Nenhum parâmetro de path para esta rota)
             ...
       + Query
-          + [nome\_parametro\_query]: `[exemplo_valor]` (required/optional, [tipo]) - [Descrição do Parâmetro]
+          + [tipoVeicul]: `[CARROS]` (required, [enum]) - [Tipo do veículo para consulta das marcas. Valores aceitos: CARROS, MOTOS, CAMINHOES]
             ...
 
   + Request (application/json)
 
-<!-- end list -->
+<!-- Response 200 (application/json) -->
 
 ```json
-{
-  "campo1": "valor1",
-  "campo2": [
-    {
-      "sub_campo": "valor"
-    }
-  ]
-}
+  {
+    "codigo": "1",
+    "nome": "Acura"
+  },
+  {
+    "codigo": "2", 
+    "nome": "Agrale"
+  },
+  {
+    "codigo": "3",
+    "nome": "Alfa Romeo"
+  }
 ```
 
-  + Response 200 (application/json)
+  + Response 400 (application/json)
 
 <!-- end list -->
 
 ```json
 {
-  "campo_sucesso": "valor_sucesso",
-  "lista_resultados": []
+  "erros": [
+    {
+      "codigo": "FIPE_001",
+      "mensagem": "Tipo de veículo inválido. Valores aceitos: CARROS, MOTOS, CAMINHOES"
+    }
+  ]
 }
 ```
 
