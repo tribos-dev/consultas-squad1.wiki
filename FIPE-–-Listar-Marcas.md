@@ -14,7 +14,9 @@ Lista as marcas de veículos disponíveis por tipo (carros, motos ou caminhões)
 Nome          | Requisição |   Tipo  |  Tamanho  |  Ocorrência  |  Observação
 
 [tipoVeiculo] |   [E]    |  [String] | [ - ] | [Obrigatório] | [Valores aceitos: CARROS, MOTOS, CAMINHOES]
+
 [codigo] |   [S]    |  [String] | [ - ] | [Obrigatório] | [Código identificador da marca]
+
 [nome] |   [S]    |  [String] | [ - ] | [Obrigatório] | [ Nome da marca]
 ...
 :::
