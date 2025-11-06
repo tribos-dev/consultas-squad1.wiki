@@ -1,14 +1,11 @@
 
-# Group [Nome do Grupo de Rotas]
+# Group [Consultas Tabela FIPE]
 
-Consultar Valor do Veículo [localhost:8080/consultas/api/fipe/marcas/59/modelos/5940/anos/2014-3?tipoVeiculo=CARROS]
+## [Consultar Valor do Veículo] [localhost:8080/consultas/api/fipe/marcas/59/modelos/5940/anos/2014-3?tipoVeiculo=CARROS]
 
-## [Nome da Rota] [http://localhost:8080/consultas/api]
+Esta rota permite consultar o valor de mercado de um veículo específico (carro, moto ou caminhão) com base no seu tipo, marca, modelo e ano-modelo, utilizando os dados da Tabela FIPE.
 
-Breve descrição da requisição.
-
-### [Nome da Rota] [MÉTODO HTTP]
-Consultar Valor do Veículo [GET]
+### [Consultar Valor do Veículo] [GET]
 
 :::
 
