@@ -48,34 +48,24 @@ Consultar Valor do Veículo [GET]
 
 ## Códigos de retorno 400
 
-Descrição dos erros específicos da rota, se houver, e como eles se relacionam com a documentação geral de erros do projeto.
+{"message": "O tipo de veículo informado é inválido. Valores aceitos: CARROS, MOTOS, CAMINHOES.", "description": "fipe.tipo.veiculo.invalido"} -  O valor fornecido no parâmetro de path `tipoVeiculo` deve ser um dos valores aceitos 
 :::
 
   + Parameters
 
-      + Headers
-        [Nome do Header]: [Valor do Exemplo] (required/optional, [tipo]) - [Descrição do Header]
+      + Headers [Authorization]: [Basic YWRtaW46YWRtaW4xMjM=] (required, [string]) - [Autenticação básica com credenciais admin:admin123
         ...
-      + Path
-          + [nome\_parametro\_path]: `[exemplo_valor]` (required/optional, [tipo]) - [Descrição do Parâmetro]
-            ...
+      + Path        
+          + `idMarca`: `59` (required, String) - Código identificador da marca, obtido previamente em uma consulta de marcas.
+          + `idModelo`: `5940` (required, String) - Código identificador do modelo, obtido previamente em uma consulta de modelos.
+          + `idAno`: `2015-1` (required, String) - Código identificador do ano-modelo do veículo.            ...
       + Query
-          + [nome\_parametro\_query]: `[exemplo_valor]` (required/optional, [tipo]) - [Descrição do Parâmetro]
+            + `tipoVeiculo`: `CARROS` (required, String) - Tipo do veículo a ser consultado. Valores aceitos: `CARROS`, `MOTOS`, `CAMINHOES`.
             ...
 
   + Request (application/json)
 
-<!-- end list -->
-
-```json
-{
-  "campo1": "valor1",
-  "campo2": [
-    {
-      "sub_campo": "valor"
-    }
-  ]
-}
+Esta requisição é do tipo GET e não possui corpo (body).
 ```
 
   + Response 200 (application/json)
@@ -84,8 +74,15 @@ Descrição dos erros específicos da rota, se houver, e como eles se relacionam
 
 ```json
 {
-  "campo_sucesso": "valor_sucesso",
-  "lista_resultados": []
+    "TipoVeiculo": 1,
+    "Valor": "R$ 48.378,00",
+    "Marca": "VW - VolksWagen",
+    "Modelo": "Gol City (Trend) 1.0 T.Flex 8V 4p",
+    "AnoModelo": 2015,
+    "Combustivel": "Gasolina",
+    "CodigoFipe": "005222-2",
+    "MesReferencia": "novembro de 2025",
+    "SiglaCombustivel": "G"
 }
 ```
 
@@ -95,12 +92,8 @@ Descrição dos erros específicos da rota, se houver, e como eles se relacionam
 
 ```json
 {
-  "erros": [
-    {
-      "codigo": "[codigo_erro]",
-      "mensagem": "Mensagem de erro detalhada."
-    }
-  ]
+    "message": "O tipo de veículo informado é inválido. Valores aceitos: CARROS, MOTOS, CAMINHOES.",
+    "description": "fipe.tipo.veiculo.invalido"
 }
 ```
 
@@ -112,7 +105,8 @@ Descrição dos erros específicos da rota, se houver, e como eles se relacionam
 {
   "erros": [
     {
-      "mensagem": "Ocorreu um erro interno no servidor."
+      "codigo": "FIPE_002",
+      "mensagem": "Erro na comunicação com a API FIPE externa"
     }
   ]
 }
