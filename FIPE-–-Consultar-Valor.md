@@ -90,6 +90,17 @@ Esta requisição é do tipo GET e não possui corpo (body).
 }
 ```
 
+  + Response 404 (application/json)
+
+<!-- end list -->
+
+```json
+{
+    "message": "Nenhum dado encontrado para os critérios informados.",
+    "description": "fipe.dados.nao.encontrados"
+}
+```
+
   + Response 400 (application/json)
 
 <!-- end list -->
@@ -113,5 +124,16 @@ Esta requisição é do tipo GET e não possui corpo (body).
       "mensagem": "Erro na comunicação com a API FIPE externa"
     }
   ]
+}
+```
+
+  + Response 503 (application/json)
+
+<!-- end list -->
+
+```json
+{
+    "message": "Serviço externo indisponível ou tempo de resposta esgotado.",
+    "description": "connect timed out"
 }
 ```
