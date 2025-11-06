@@ -69,9 +69,8 @@ Consultar Valor do Veículo [GET]
 ```
 
 
-<!-- end list -->
 
-```json
+```
 Esta requisição é do tipo GET e não possui corpo (body).
 ```
 
