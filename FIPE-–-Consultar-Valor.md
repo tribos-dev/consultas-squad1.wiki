@@ -72,10 +72,7 @@ Consultar Valor do Veículo [GET]
 <!-- end list -->
 
 ```json
-{
-    "message": "O tipo de veículo informado é inválido. Valores aceitos: CARROS, MOTOS, CAMINHOES.",
-    "description": "fipe.tipo.veiculo.invalido"
-}
+Esta requisição é do tipo GET e não possui corpo (body).
 ```
 
   + Response 200 (application/json)
