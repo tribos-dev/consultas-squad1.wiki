@@ -90,17 +90,6 @@ Esta requisição é do tipo GET e não possui corpo (body).
 }
 ```
 
-  + Response 404 (application/json)
-
-<!-- end list -->
-
-```json
-{
-    "message": "Nenhum dado encontrado para os critérios informados.",
-    "description": "fipe.dados.nao.encontrados"
-}
-```
-
   + Response 400 (application/json)
 
 <!-- end list -->
@@ -110,6 +99,18 @@ Esta requisição é do tipo GET e não possui corpo (body).
     "message": "O tipo de veículo informado é inválido. Valores aceitos: CARROS, MOTOS, CAMINHOES.",
     "description": "fipe.tipo.veiculo.invalido"
 }
+```
+
+  + Response 404 (application/json)
+
+<!-- end list -->
+
+```json
+{
+    "message": "Nenhum dado encontrado para os critérios informados.",
+    "description": "fipe.dados.nao.encontrados"
+}
+
 ```
 
   + Response 500 (application/json)
