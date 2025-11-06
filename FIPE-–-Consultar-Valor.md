@@ -1,11 +1,14 @@
 
 # Group [Nome do Grupo de Rotas]
 
+Consultar Valor do Veículo [localhost:8080/consultas/api/fipe/marcas/59/modelos/5940/anos/2014-3?tipoVeiculo=CARROS]
+
 ## [Nome da Rota] [http://localhost:8080/consultas/api]
 
 Breve descrição da requisição.
 
 ### [Nome da Rota] [MÉTODO HTTP]
+Consultar Valor do Veículo [GET]
 
 :::
 
@@ -13,6 +16,7 @@ Breve descrição da requisição.
 
 Nome          | Requisição |   Tipo  |  Tamanho  |  Ocorrência  |  Observação
 
+[nome\_campo] |   [E/S]    |  [Tipo] | [Tamanho] | [Ocorrência] | [Observação]
 [nome\_campo] |   [E/S]    |  [Tipo] | [Tamanho] | [Ocorrência] | [Observação]
 ...
 :::
