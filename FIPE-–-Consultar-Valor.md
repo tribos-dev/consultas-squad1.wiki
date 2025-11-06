@@ -16,19 +16,19 @@ Consultar Valor do Veículo [GET]
 
 | Nome | Requisição | Tipo | Tamanho | Ocorrência | Observação |
 
-| tipoVeiculo | E | String | N/A | 1 | Parâmetro de path. Valores aceitos: `CARROS`, `MOTOS`, `CAMINHOES`. |
-| idMarca | E | String | N/A | 1 | Parâmetro de path. Código da marca do veículo. |
-| idModelo | E | String | N/A | 1 | Parâmetro de path. Código do modelo do veículo. |
-| idAno | E | String | N/A | 1 | Parâmetro de path. Código do ano-modelo no formato `YYYY-M` (ex: `2021-1`). |
-| TipoVeiculo | S | Integer | N/A | 1 | Código numérico que representa o tipo de veículo. |
-| Valor | S | String | N/A | 1 | Valor de mercado do veículo, formatado em Reais (ex: "R$ 48.378,00"). |
-| Marca | S | String | N/A | 1 | Nome da fabricante do veículo (ex: "VW - VolksWagen"). |
-| Modelo | S | String | N/A | 1 | Nome do modelo do veículo (ex: "Gol City (Trend) 1.0 T.Flex 8V 4p"). |
-| AnoModelo | S | Integer | N/A | 1 | Ano de fabricação do modelo consultado. |
-| Combustivel | S | String | N/A | 1 | Tipo de combustível do veículo (ex: "Gasolina"). |
-| CodigoFipe | S | String | N/A | 1 | Código FIPE único para o veículo consultado. |
-| MesReferencia | S | String | N/A | 1 | Mês de referência da cotação do valor (ex: "novembro de 2025"). |
-| SiglaCombustivel| S | String | N/A | 1 | Sigla que representa o tipo de combustível (ex: "G"). |
+| tipoVeiculo | E | String | N/A | 1 | [Parâmetro de path. Valores aceitos: `CARROS`, `MOTOS`, `CAMINHOES`]
+| idMarca | E | String | N/A | 1 | [Parâmetro de path. Código da marca do veículo]
+| idModelo | E | String | N/A | 1 | [Parâmetro de path. Código do modelo do veículo]
+| idAno | E | String | N/A | 1 | [Parâmetro de path. Código do ano-modelo no formato `YYYY-M` (ex: `2021-1`)]
+| TipoVeiculo | S | Integer | N/A | 1 | [Código numérico que representa o tipo de veículo]
+| Valor | S | String | N/A | 1 | [Valor de mercado do veículo, formatado em Reais (ex: "R$ 48.378,00")]
+| Marca | S | String | N/A | 1 | [Nome da fabricante do veículo (ex: "VW - VolksWagen")]
+| Modelo | S | String | N/A | 1 | [Nome do modelo do veículo (ex: "Gol City (Trend) 1.0 T.Flex 8V 4p")]
+| AnoModelo | S | Integer | N/A | 1 | [Ano de fabricação do modelo consultado]
+| Combustivel | S | String | N/A | 1 | [Tipo de combustível do veículo (ex: "Gasolina")]
+| CodigoFipe | S | String | N/A | 1 | [Código FIPE único para o veículo consultado]
+| MesReferencia | S | String | N/A | 1 | [Mês de referência da cotação do valor (ex: "novembro de 2025")]
+| SiglaCombustivel| S | String | N/A | 1 | [Sigla que representa o tipo de combustível (ex: "G")]
 ...
 :::
 
