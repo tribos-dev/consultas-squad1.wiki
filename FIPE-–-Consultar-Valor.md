@@ -67,6 +67,16 @@ Consultar Valor do Veículo [GET]
 
 Esta requisição é do tipo GET e não possui corpo (body).
 ```
+ + Response 400 (application/json)
+
+<!-- end list -->
+
+```json
+{
+    "message": "O tipo de veículo informado é inválido. Valores aceitos: CARROS, MOTOS, CAMINHOES.",
+    "description": "fipe.tipo.veiculo.invalido"
+}
+```
 
   + Response 200 (application/json)
 
