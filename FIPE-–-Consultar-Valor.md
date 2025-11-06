@@ -17,6 +17,7 @@ Consultar Valor do Veículo [GET]
 | Nome | Requisição | Tipo | Tamanho | Ocorrência | Observação |
 
 | tipoVeiculo] | E | String | N/A | 1 | [Parâmetro de path. Valores aceitos: `CARROS`, `MOTOS`, `CAMINHOES`]
+
 | [idMarca] | E | String | N/A | 1 | [Parâmetro de path. Código da marca do veículo]
 | [idModelo] | E | String | N/A | 1 | [Parâmetro de path. Código do modelo do veículo]
 | [idAno] | E | String | N/A | 1 | [Parâmetro de path. Código do ano-modelo no formato `YYYY-M` (ex: `2021-1`)]
