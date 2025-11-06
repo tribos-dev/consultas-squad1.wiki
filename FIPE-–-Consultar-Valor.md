@@ -63,14 +63,13 @@ Consultar Valor do Veículo [GET]
             + `tipoVeiculo`: `CARROS` (required, String) - Tipo do veículo a ser consultado. Valores aceitos: `CARROS`, `MOTOS`, `CAMINHOES`.
             ...
 
+  
   + Request (application/json)
 
 
 ```
 
-
-
-```
+```json
 Esta requisição é do tipo GET e não possui corpo (body).
 ```
 
