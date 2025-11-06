@@ -65,9 +65,9 @@ Consultar Valor do Veículo [GET]
 
   + Request (application/json)
 
-Esta requisição é do tipo GET e não possui corpo (body).
+
 ```
- + Response 400 (application/json)
+
 
 <!-- end list -->
 
